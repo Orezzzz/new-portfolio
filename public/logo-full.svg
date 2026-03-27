@@ -1,0 +1,27 @@
+<svg width="640" height="180" viewBox="0 0 640 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="16" x2="150" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="name" x1="196" y1="56" x2="484" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="14" y="14" width="152" height="152" rx="38" fill="url(#bg)"/>
+  <rect x="14" y="14" width="152" height="152" rx="38" fill="black" fill-opacity="0.12"/>
+
+  <path d="M51 90C51 68.46 68.46 51 90 51H106C108.209 51 110 52.7909 110 55V65C110 67.2091 108.209 69 106 69H90C78.402 69 69 78.402 69 90C69 101.598 78.402 111 90 111H106C108.209 111 110 112.791 110 115V125C110 127.209 108.209 129 106 129H90C68.46 129 51 111.54 51 90Z" fill="#F0F9FF"/>
+  <path d="M94 53C94 50.7909 95.7909 49 98 49H108C110.209 49 112 50.7909 112 53V86.5L129.793 68.8076C131.356 67.2532 133.884 67.2583 135.441 68.815L142.185 75.5589C143.748 77.1226 143.748 79.6578 142.185 81.2215L125.517 97.9076L142.333 114.936C143.886 116.508 143.871 119.039 142.299 120.592L135.418 127.39C133.847 128.942 131.316 128.927 129.764 127.356L112 109.373V127C112 129.209 110.209 131 108 131H98C95.7909 131 94 129.209 94 127V53Z" fill="#EEF2FF"/>
+
+  <text x="198" y="96" fill="url(#name)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="0.6">
+    Guru K
+  </text>
+  <text x="200" y="128" fill="#A5B4FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="500">
+    Front-End Developer
+  </text>
+</svg>
+

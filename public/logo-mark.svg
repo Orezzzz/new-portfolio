@@ -1,0 +1,20 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="20" x2="228" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="glyph" x1="70" y1="64" x2="188" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ECFEFF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="224" height="224" rx="56" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="56" fill="black" fill-opacity="0.12"/>
+
+  <path d="M72 128C72 96.06 97.98 70 130 70H154C157.314 70 160 72.6863 160 76V90C160 93.3137 157.314 96 154 96H130C112.327 96 98 110.327 98 128C98 145.673 112.327 160 130 160H154C157.314 160 160 162.686 160 166V180C160 183.314 157.314 186 154 186H130C97.98 186 72 159.94 72 128Z" fill="url(#glyph)"/>
+  <path d="M136 72C136 68.6863 138.686 66 142 66H156C159.314 66 162 68.6863 162 72V122.5L187.493 97.1508C189.838 94.8185 193.636 94.8239 195.975 97.1629L205.843 107.031C208.188 109.376 208.188 113.178 205.843 115.524L181.386 140L206.089 165.016C208.418 167.375 208.394 171.175 206.035 173.504L195.973 183.443C193.614 185.772 189.814 185.748 187.485 183.389L162 157.591V184C162 187.314 159.314 190 156 190H142C138.686 190 136 187.314 136 184V72Z" fill="#EEF2FF"/>
+</svg>
+
